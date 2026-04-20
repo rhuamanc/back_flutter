@@ -1,0 +1,21 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "backend de delivery",
+  "keywords": [
+    "flutter",
+    "delivery",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "author": "Ricardo Huaman",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "http": "^0.0.1-security"
+  }
+}
